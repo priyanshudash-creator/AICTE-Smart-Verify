@@ -1,0 +1,134 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --sv-primary: #102A43;
+    --sv-secondary: #2563EB;
+    --sv-bg: #F5F7FA;
+    --sv-card: #FFFFFF;
+    --sv-text: #334155;
+  }
+
+  body {
+    font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background-color: #F5F7FA;
+    color: #334155;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom sleek scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F1F5F9;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94A3B8;
+}
+
+/* Dark / High-Contrast Theme Preference Support */
+.theme-dark {
+  background-color: #0F172A;
+  color: #E2E8F0;
+}
+
+.theme-dark .sv-main-bg {
+  background-color: #0F172A;
+}
+
+.theme-dark .sv-card {
+  background-color: #1E293B;
+  border-color: #334155;
+  color: #E2E8F0;
+}
+
+.theme-dark .sv-card-muted {
+  background-color: #0F172A;
+  border-color: #334155;
+}
+
+.theme-dark .sv-text-primary {
+  color: #F8FAFC;
+}
+
+.theme-dark .sv-text-muted {
+  color: #94A3B8;
+}
+
+.theme-dark .sv-card h1,
+.theme-dark .sv-card h2,
+.theme-dark .sv-card h3,
+.theme-dark .sv-card h4,
+.theme-dark .sv-card label {
+  color: #F1F5F9;
+}
+
+.theme-dark .sv-card input,
+.theme-dark .sv-card select,
+.theme-dark .sv-card textarea {
+  background-color: #0F172A;
+  border-color: #475569;
+  color: #F8FAFC;
+}
+
+.theme-dark .sv-card table thead tr {
+  background-color: #0F172A;
+  color: #CBD5E1;
+}
+
+.theme-dark .sv-card table tbody tr:hover {
+  background-color: rgba(51, 65, 85, 0.45);
+}
+
+.theme-dark .sv-card .text-\[\#102A43\],
+.theme-dark .sv-card .text-\[\#334155\] {
+  color: #E2E8F0;
+}
+
+.theme-dark .sv-card .bg-\[\#F5F7FA\],
+.theme-dark .sv-card .bg-slate-50 {
+  background-color: #0F172A;
+  border-color: #334155;
+}
+
+.theme-contrast .sv-card {
+  border-color: #94A3B8;
+  box-shadow: 0 1px 3px rgba(16, 42, 67, 0.12);
+}
+
+.density-compact table td,
+.density-compact table th {
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
+}
+
+/* Print Styles for EoA & Analytics Reports */
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #FFFFFF !important;
+    color: #0F172A !important;
+  }
+  .print-only-full {
+    margin: 0 !important;
+    padding: 0 !important;
+    width: 100% !important;
+  }
+}
